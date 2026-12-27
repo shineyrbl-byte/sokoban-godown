@@ -1,0 +1,1 @@
+{ "name": "sokoban-godown", "private": true, "type": "module", "scripts": { "dev": "python3 -m http.server 4190", "test": "node --test" } }
